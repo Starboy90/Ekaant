@@ -1,0 +1,72 @@
+{
+
+  "nav" : {"image" : "/images/EKAANT_LOGO.png"},
+
+  "hero": {
+    "title": "WELCOME TO EKAANT – AGRO TOURISM RETREAT NEAR BOR TIGER RESERVE, MAHARASHTRA",
+    "subtitle": "Where Silence Heals, And Nature Whispers.....",
+    "image": "/images/hero.jpg"
+  },
+ "about": {
+  "title": "Ekaant (एकांत)",
+  "description": "Meaning **solitude** in Sanskrit — was born from a simple yet powerful vision: to create a space where people could escape the chaos of everyday life and experience true peace in the lap of nature.\n\nOur retreat is designed around the principles of **sustainable living**, **mindful travel**, and authentic rural experiences. At Ekaant, you’ll find no loud music, no distractions — only nature’s rhythm, traditional hospitality, and the gentle hum of wildlife.\n\nWhether you’re a solo traveller looking for quiet, a couple seeking a soulful escape, or a family wanting to introduce your children to the joys of rural India — Ekaant welcomes you with open arms and a calm heart.",
+  "image": "/images/about.png",
+  "buttonText": "Explore More"
+},
+
+"offers": {
+  "heading":"WHAT WE OFFER",
+  "items": [
+    { "title": "Boutique Farm Stay", "image": "/images/offer1.png" },
+    { "title": "Agro-Tourism Activities", "image": "/images/offer2.png" },
+    { "title": "Forest & Wildlife Encounters", "image": "/images/offer3.png" },
+    { "title": "Stargazing Nights", "image": "/images/offer4.png" },
+    { "title": "Bonfire Evenings", "image": "/images/offer5.png" },
+    { "title": "Digital Detox & Wellness", "image": "/images/offer6.png" }
+  ],
+  "buttonText": "Book Now"
+},
+
+
+  "gallery": [
+    { "image": "/images/hero.jpg" },
+    { "image": "/images/offer1.png" },
+    { "image": "/images/offer3.png" },
+    { "image": "/images/offer2.png" },
+    {"image":"/images/offer4.png"}
+  ],
+  "reach": {
+    "road": [
+      "80 Km From Nagpur",
+      "40 Km From Wardha",
+      "Well Connected Via NH-361 And Local Village Roads",
+      "Ample Parking Available At The Property"
+    ],
+    "train": [
+      "Nearest Railway Station: Seloo (10 Km), Wardha Junction (40 Km)",
+      "Taxis And Local Autos Available From Stations"
+    ],
+    "air": [
+      "Nearest Airport: Nagpur Dr. Babasaheb Ambedkar International Airport (Approx. 90 Km)",
+      "Car Rentals Or Private Taxis Available"
+    ]
+  },
+  "faq": [
+    { "q": "Is the ekaant child-friendly?", "a": "Yes, children love the open spaces, animals, and orchard walks. We also have kid-safe areas and swings." },
+    { "q": "Is There Mobile Network Or Internet?", "a": "Mobile networks are patchy (which is a blessing!), but we do provide limited Wi-Fi for emergencies." },
+    { "q": "Can We Spot Tigers Or Wildlife Here?", "a": "Bor Tiger Reserve is known for its tiger sightings. While we cannot guarantee sightings, safaris can be arranged, and wildlife often visits the nearby buffer zones." },
+    { "q": "Is Food Included In The Stay?", "a": "Yes, we offer delicious home-style Maharashtrian meals made with locally sourced organic ingredients." },
+    { "q": "Do You Allow Pets?", "a": "Yes! Ekaant is pet-friendly. We just ask that pets are kept on leash and do not disturb the wildlife." },
+    { "q": "What Is The Best Time To Visit?", "a": " October to March is ideal, with pleasant weather and clear skies for stargazing. Monsoon (July-Sept) is lush and magical, too." }
+  ],
+
+  "footer": {
+    "heading": "WE’D LOVE TO HELP YOU PLAN YOUR PEACEFUL ESCAPE.",
+    "contact": {
+      "phone": "+91 9988776655",
+      "email": "ekaant@neave.tech",
+      "instagram": "@ekaant",
+      "location": "Near Bor Tiger Reserve, Wardha, Maharashtra"
+    }
+  }
+}
